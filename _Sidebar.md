@@ -1,5 +1,5 @@
 # Table of Contents
-**Author:** Dusan Djordjevic
+**Authors:** Dusan Djordjevic
 
 # General
 <ul>
