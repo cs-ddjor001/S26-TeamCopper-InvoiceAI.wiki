@@ -1,8 +1,8 @@
 # General
 <ul>
 <li><a href="https://github.com/cs-ddjor001/S26-TeamCopper-InvoiceAI/wiki">Home</a></li>
-<li>References</li><a href="https://github.com/cs-ddjor001/S26-TeamCopper-InvoiceAI/wiki">References</a></li>
-<li>Glossary</li><a href="https://github.com/cs-ddjor001/S26-TeamCopper-InvoiceAI/wiki">Glossary and Definitions</a></li>
+<li>References</li><a href="https://github.com/cs-ddjor001/S26-TeamCopper-InvoiceAI/wiki/References">References</a></li>
+<li>Glossary</li><a href="https://github.com/cs-ddjor001/S26-TeamCopper-InvoiceAI/wiki/Glossary and Definitions">Glossary</a></li>
 </ul>
 
 # Processes
