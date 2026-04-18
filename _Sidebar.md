@@ -30,5 +30,5 @@
 <li><a href="https://github.com/cs-ddjor001/S26-TeamCopper-InvoiceAI/wiki/Matching an Invoice to a PO">Matching an Invoice to a PO</a></li>
 <li><a href="https://github.com/cs-ddjor001/S26-TeamCopper-InvoiceAI/wiki/Generate a Confidence Score">Generate a Confidence Score</a></li>
 <li><a href="https://github.com/cs-ddjor001/S26-TeamCopper-InvoiceAI/wiki/Assigning a Invoice to an AP Clerk">Assigning a Invoice to an AP Clerk</a></li>
-<li><a href="https://github.com/cs-ddjor001/S26-TeamCopper-InvoiceAI/wiki/Changing-AI-Models>Changing AI Models</a></li>
+<li><a href="https://github.com/cs-ddjor001/S26-TeamCopper-InvoiceAI/wiki/Changing-AI-Models">Changing AI Models</a></li>
 </ul>
