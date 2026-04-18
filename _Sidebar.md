@@ -20,3 +20,8 @@
 </ul>
 
 # Tasks
+<ul>
+<li><a href="https://github.com/cs-ddjor001/S26-TeamCopper-InvoiceAI/wiki/Launching the AI Model">Launching the AI Model/a></li>
+<li><a href="https://github.com/cs-ddjor001/S26-TeamCopper-InvoiceAI/wiki/Extracting an Invoice">Extracting an Invoice</a></li>
+<li><a href="https://github.com/cs-ddjor001/S26-TeamCopper-InvoiceAI/wiki/Matching an Invoice to a PO">Matching an Invoice to a PO</a></li>
+</ul>
