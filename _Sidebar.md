@@ -1,3 +1,6 @@
+# Table of Contents
+**Author:** Dusan Djordjevic
+
 # General
 <ul>
 <li><a href="https://github.com/cs-ddjor001/S26-TeamCopper-InvoiceAI/wiki">Home</a></li>
