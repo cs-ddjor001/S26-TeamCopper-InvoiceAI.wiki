@@ -8,6 +8,8 @@
 # Processes
 <ul>
 <li><a href="https://github.com/cs-ddjor001/S26-TeamCopper-InvoiceAI/wiki/Process Overview">Process Overview</a></li>
+<li><a href="https://github.com/cs-ddjor001/S26-TeamCopper-InvoiceAI/wiki/Uploading-a-PDF">Uploading a PDF</a></li>
+<li><a href="https://github.com/cs-ddjor001/S26-TeamCopper-InvoiceAI/wiki/Reviewing-Matched-and-Unmatched-PDFs">Reviewing Matched and Unmatched PDFs</a></li>
 </ul>
 
 # Interfaces
