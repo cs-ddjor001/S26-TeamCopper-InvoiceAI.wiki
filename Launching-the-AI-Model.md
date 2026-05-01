@@ -27,7 +27,7 @@ For other operating systems, refer to llama.cpp installation guide: [llama.cpp](
 With llama.cpp installed and model downloaded onto your device, you can now run the model locally. On Windows OS, use the following command in powershell to launch the model:
 
 ```sh
-llama-server --model path_to_your_model\Qwen3.5-4B.Q4_K_M.gguf --mmproj path_to_your_mmproj\mmproj-BF16.gguf --port 8080
+llama-server --model path_to_your_model\Qwen3.5-4B.Q4_K_S.gguf --mmproj path_to_your_mmproj\mmproj-BF16.gguf --port 8080
 ```
 
 Once the server starts successfully, you should see the following in your terminal:
