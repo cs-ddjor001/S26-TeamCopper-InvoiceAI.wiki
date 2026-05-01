@@ -1,7 +1,5 @@
+Authors: Savannah Todd
 # Login Page
-
-Author: Savannah Todd
-***
 
 The login page is the first page that shall greet the user when opening AI<sup>2</sup>. From here, the user shall need only 
 input their username and click login to be rerouted to their appropriate dashboard. 
