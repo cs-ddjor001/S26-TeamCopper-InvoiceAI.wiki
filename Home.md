@@ -14,4 +14,4 @@ This app was designed to help companies that still process their invoices manual
 
 ## How do I use it? 
 
-That's what this Wiki is for. On the left side of your screen, you have a Table Of Contents with links to every page of this Wiki that will guide you through how the app works, how to use it, and much more. Go ahead and click on any of them to learn more. Happy invoicing!
+That's what this Wiki is for. On the right side of your screen, you have a Table Of Contents with links to every page of this Wiki that will guide you through how the app works, how to use it, and much more. Go ahead and click on any of them to learn more. Happy invoicing!
