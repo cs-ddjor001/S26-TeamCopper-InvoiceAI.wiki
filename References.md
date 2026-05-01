@@ -2,6 +2,8 @@
 
 # References 
 
+Welcome to the References page! Here you will find a list of all our sources that have been used throughout the making of AI². 
+
 * ADS Pitch Document Sample
 * Tamaro, R. (2025, March 4). *The Hidden Costs of Manual*
     *Accounts Payable and How Automation Solves Them - CASO Document Management. CASO Document Management.* https://caso.com/2025/03/the-hidden-costs-of-manual-accounts-payable-and-how-automation-solves-them/

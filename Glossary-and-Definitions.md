@@ -2,6 +2,8 @@
 
 # Glossary 
 
+Welcome to the Glossary page! Here you will find the definitions for terms you may or may not recognize that will be used throughout this Wiki and within the app itself. 
+
 * **AI² (Artificially Intelligent Invoices):** The proposed automated invoice processing system designed to streamline Accounts Payable workflows through AI-driven matching, classification, and routing.
 * **Alteryx:** A data automation and analytics tool that enables secure API connections and data workflows between applications.
 * **AP (Accounts Payable):** The amount a business owes for goods and services purchased on credit; typically due at intervals of 30, 45, 60, or 90 days depending on repayment terms.
