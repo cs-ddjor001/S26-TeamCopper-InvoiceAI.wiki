@@ -1,6 +1,6 @@
 **Authors:** Dusan Djordjevic, Lynda Salinas Ascanova
 
-# Home Page!! RAAAAAA 
+# Home
 
 Welcome to the S26-TeamCopper-InvoiceAI wiki! This is where we will be going over the AI² web app and how to use it. But, first... 
 
