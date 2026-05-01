@@ -5,9 +5,9 @@ The login page is the first page that shall greet the user when opening AI<sup>2
 input their username and click login to be rerouted to their appropriate dashboard. 
 
 The dashboards the user shall be able to access from the login page are as follows:
-* Administrator
-* Accounts Payable Team Member
-* Model Trainer
+* [Administrator](https://github.com/cs-ddjor001/S26-TeamCopper-InvoiceAI/wiki/Administrator-Page#administrator-page)
+* [Accounts Payable Team Member](https://github.com/cs-ddjor001/S26-TeamCopper-InvoiceAI/wiki/AP-Team-Member-Page#ap-team-member-page)
+* [Model Trainer](https://github.com/cs-ddjor001/S26-TeamCopper-InvoiceAI/wiki/Model-Trainer-Page#model-trainer-page)
 
 To access default pages, the user shall use one of the following:
 * sally.admin
