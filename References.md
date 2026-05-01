@@ -1,1 +1,1 @@
-**Authors:** Dusan Djordjevic
+**Authors:** Dusan Djordjevic, Lynda Salinas Ascanova
