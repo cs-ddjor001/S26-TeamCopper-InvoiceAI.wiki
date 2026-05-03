@@ -1,7 +1,5 @@
 **Author:** Quin Elson
 
-**Author:** Quin Elson
-
 ## Purpose
 Invoices that arrive in AI² must be assigned to a specific AP team member who is responsible for reviewing and completing them. Assignment can happen automatically based on routing rules, or manually by the Administrator. This page explains both methods.
 
