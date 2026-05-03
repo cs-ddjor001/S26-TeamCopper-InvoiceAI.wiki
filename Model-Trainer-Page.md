@@ -36,15 +36,17 @@ The training & retraining tab allows team members to configure training runs for
 
 
 ### Accuracy & Performance Tab
-The completed invoices tab once again gives the AP team member a reference for their assigned vendors, and analytics for their total processed invoices and  their average processing  time. They may also view their completed invoices here. 
+This tab tracks how well the AI model performs over time. Here a team member can view statistics about match accuracy, extraction accuracy, number of false positives, average confidence score, as well as a graph of accuracy over time. Information about confidence score distribution and extraction field accuracy is also shown.
 ***
-<img width="960" alt="Screenshot 2026-05-01 014102" src="https://github.com/user-attachments/assets/d7b8af7f-4c13-4b95-ac00-82d2ef7e408f" />
+<img width="938" height="926" alt="Screenshot 2026-05-02 222445" src="https://github.com/user-attachments/assets/207ba79b-8b44-48c4-94d5-f065d826d83c" />
+
 
 
 ### System Resources Tab
-The completed invoices tab once again gives the AP team member a reference for their assigned vendors, and analytics for their total processed invoices and  their average processing  time. They may also view their completed invoices here. 
+This tab shows the hardware usage of the AI model currently running. CPU, memory, and GPU information is included.
 ***
 
+<img width="930" height="761" alt="Screenshot 2026-05-02 222617" src="https://github.com/user-attachments/assets/3abc4fc2-dee0-4f9a-9a48-68ccb99657a7" />
 
 ### Back to Home
 The team member may navigate back to the login page from any tab by utilizing the "Back to Home" button located on the far left bottom of the page, directly above the dark grey page footer.
