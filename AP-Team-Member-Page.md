@@ -11,9 +11,9 @@ All pages shall only show vendors and invoices either directly assigned to or up
 ***
 
 The dashboard shall consist of three tabs that the team member may use to view different content. The three tabs are as follows:
-* Overview
-* Review & Match
-* Completed Invoices
+* [Overview](https://github.com/cs-ddjor001/S26-TeamCopper-InvoiceAI/wiki/AP-Team-Member-Page#overview-tab)
+* [Review & Match](https://github.com/cs-ddjor001/S26-TeamCopper-InvoiceAI/wiki/AP-Team-Member-Page#review--match-tab)
+* [Completed Invoices](https://github.com/cs-ddjor001/S26-TeamCopper-InvoiceAI/wiki/AP-Team-Member-Page#completed-invoices-tab)
 
 ### Overview Tab
 The overview tab allows the team member to view their daily invoices received, processed, and pending, as well as the total number of invoices required to be completed by the end of the current work week. 
