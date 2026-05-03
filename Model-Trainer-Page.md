@@ -1,4 +1,4 @@
-Author: Tommy
+Author: Tommy Fuller
 
 # AP Model Trainer Page
 
