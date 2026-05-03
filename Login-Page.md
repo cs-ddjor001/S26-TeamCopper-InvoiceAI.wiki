@@ -15,3 +15,5 @@ To access default pages, the user shall use one of the following:
 * tom.ap
 
 The only dashboard with login functionality beyond the default pages at this time is the accounts payable team member dashboard.
+***
+<img width="1920" alt="Screenshot 2026-05-02 190015" src="https://github.com/user-attachments/assets/062bf5d4-67ea-4deb-8ce0-c8f6c0bff00a" />
