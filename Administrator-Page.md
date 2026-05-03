@@ -1,4 +1,4 @@
-**Author**: Julian Diaz
+**Author:** Julian Diaz
 
 # Purpose
 The Administrator Page oversees the operations of the __AP Team Member__ with information regarding invoice intake, matching, performance analytics, and high-volume suppliers.
