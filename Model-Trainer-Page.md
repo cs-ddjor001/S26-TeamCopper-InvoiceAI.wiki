@@ -3,7 +3,8 @@ Author: Tommy Fuller
 
 # AP Model Trainer Page
 ***
-<img width="1899" height="843" alt="Screenshot 2026-05-02 220750" src="https://github.com/user-attachments/assets/81a8018c-3510-45d3-b8c1-78d58b4c99c9" />
+<img width="935" height="773" alt="Screenshot 2026-05-02 222112" src="https://github.com/user-attachments/assets/642d6ec0-19a5-48e7-b56a-c4fe498ab33b" />
+
 
 ***
 
@@ -24,13 +25,15 @@ The overview tab shows the information for the current model. This includes:
 
 
 *** 
-<img width="1899" height="843" alt="Screenshot 2026-05-02 220750" src="https://github.com/user-attachments/assets/81a8018c-3510-45d3-b8c1-78d58b4c99c9" />
+<img width="935" height="773" alt="Screenshot 2026-05-02 222112" src="https://github.com/user-attachments/assets/642d6ec0-19a5-48e7-b56a-c4fe498ab33b" />
+
 
 ### Training & Retraining Tab
 The training & retraining tab allows team members to configure training runs for the AI Model. A team member can configure retraining cadence, learning rate, epochs, and batch size for the training runs. A team member can also manually train a model on a specific dataset.
 
 ***
-<img width="1898" height="886" alt="Screenshot 2026-05-02 221840" src="https://github.com/user-attachments/assets/b2068c2b-4fac-43ec-9a16-c81689570aa3" />
+<img width="937" height="835" alt="Screenshot 2026-05-02 222033" src="https://github.com/user-attachments/assets/3de14afd-e0bd-44ad-bab5-2d5c894da6db" />
+
 
 ### Accuracy & Performance Tab
 The completed invoices tab once again gives the AP team member a reference for their assigned vendors, and analytics for their total processed invoices and  their average processing  time. They may also view their completed invoices here. 
